@@ -1,0 +1,10 @@
+{
+  "name": "liver-life-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page for Liver Life by Naya Jeevan Ayurved.",
+  "scripts": {
+    "dev": "npx --yes live-server --port=5510 --host=127.0.0.1 --watch=. --wait=200 --no-css-inject",
+    "start": "npx --yes live-server --port=5510 --host=127.0.0.1 --no-browser"
+  }
+}
